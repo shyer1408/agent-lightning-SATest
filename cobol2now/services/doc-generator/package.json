@@ -1,0 +1,16 @@
+{
+  "name": "@cobol2now/doc-generator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint src/",
+    "test": "echo \"No tests yet\""
+  },
+  "devDependencies": {
+    "typescript": "~5.7.0"
+  }
+}

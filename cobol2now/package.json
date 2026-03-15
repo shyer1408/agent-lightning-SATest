@@ -1,0 +1,12 @@
+{
+  "name": "cobol2now",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @cobol2now/website dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "deploy": "pnpm --filter @cobol2now/website build"
+  }
+}
